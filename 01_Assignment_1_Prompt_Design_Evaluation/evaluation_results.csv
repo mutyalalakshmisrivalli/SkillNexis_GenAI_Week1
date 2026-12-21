@@ -1,0 +1,8 @@
+Example_No,Task_Type,Expected_Result,Actual_Output,Correctness,Instruction_Following_Error,Remarks
+Example,Topic,Factual Accuracy,Important Information Preserved,Evaluation
+1,Artificial Intelligence,Correct,Yes,Accurate summary
+2,Artificial Intelligence,Correct,Yes,Accurate summary
+3,Machine Learning,Correct,Yes,Accurate summary
+4,Education,Correct,Yes,Accurate summary
+5,Environment,Correct,Yes,Accurate summary
+6,Healthcare,Correct,Yes,Accurate summary
